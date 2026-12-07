@@ -1,0 +1,62 @@
+{
+  "name": "@mailbox-bot/sdk",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript SDK and CLI for mailbox.bot — send USPS & FedEx letters, certified mail, and manage AI agent physical mailboxes.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./cli": {
+      "types": "./dist/cli.d.ts",
+      "import": "./dist/cli.js"
+    }
+  },
+  "bin": {
+    "mailbox-bot": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "context7.json"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mailbox-bot",
+    "postal-mail",
+    "mail-api",
+    "certified-mail",
+    "usps",
+    "fedex",
+    "print-and-mail",
+    "virtual-mailbox",
+    "ai-agents",
+    "mcp",
+    "agent-tools",
+    "webhooks"
+  ],
+  "homepage": "https://mailbox.bot/api-docs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arbengine/mailbox-bot-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/arbengine/mailbox-bot-sdk/issues",
+    "email": "support@mailbox.bot"
+  },
+  "author": "Golden Ratio, LLC <support@mailbox.bot>",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}

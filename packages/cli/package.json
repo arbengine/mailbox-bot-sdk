@@ -1,0 +1,37 @@
+{
+  "name": "mailbox-bot",
+  "version": "0.1.0",
+  "description": "CLI for mailbox.bot — send USPS & FedEx letters, certified mail, and search AI agent physical mailboxes from the terminal.",
+  "type": "module",
+  "bin": {
+    "mailbox-bot": "./bin/mailbox-bot.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@mailbox-bot/sdk": "^0.1.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mailbox-bot",
+    "postal-mail",
+    "certified-mail",
+    "usps",
+    "fedex",
+    "ai-agents",
+    "cli",
+    "mcp"
+  ],
+  "homepage": "https://mailbox.bot/api-docs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arbengine/mailbox-bot-sdk.git"
+  },
+  "author": "Golden Ratio, LLC <support@mailbox.bot>",
+  "license": "MIT"
+}
