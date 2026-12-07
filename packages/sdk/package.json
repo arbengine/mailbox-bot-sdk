@@ -16,7 +16,7 @@
     }
   },
   "bin": {
-    "mailbox-bot": "./dist/cli.js"
+    "mailbox-bot": "dist/cli.js"
   },
   "files": [
     "dist",
@@ -48,7 +48,7 @@
   "homepage": "https://mailbox.bot/api-docs",
   "repository": {
     "type": "git",
-    "url": "https://github.com/arbengine/mailbox-bot-sdk.git"
+    "url": "git+https://github.com/arbengine/mailbox-bot-sdk.git"
   },
   "bugs": {
     "url": "https://github.com/arbengine/mailbox-bot-sdk/issues",

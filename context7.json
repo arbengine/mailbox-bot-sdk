@@ -1,5 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/arbengine/mailbox-bot-sdk",
+  "public_key": "pk_ukp0ODRtjYNDTuwVX6pbQ",
   "projectTitle": "@mailbox-bot/sdk",
   "description": "Zero-dependency TypeScript SDK, CLI, and OpenAPI specifications for mailbox.bot — send USPS & FedEx letters, certified mail, batch postcards, and manage AI agent physical mailboxes.",
   "folders": ["packages/sdk"],
